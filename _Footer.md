@@ -1,1 +1,1 @@
-If you are stuck with something, have any ideas, want to improve anything or tell me anything, don't hesitate do DM me on discord: OpKarol#5694.
+If you are stuck with something, have any ideas, want to improve anything or tell me anything, don't hesitate to DM me on discord: OpKarol#5694.
